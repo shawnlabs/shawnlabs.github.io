@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://shawnlabs.github.io/al-folio/sitemap.xml
+Sitemap: https://shawnlabs.github.io/sitemap.xml
